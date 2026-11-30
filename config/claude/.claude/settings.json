@@ -75,7 +75,10 @@
     "frontend-design@claude-plugins-official": true,
     "ruby-lsp@claude-plugins-official": true,
     "attention-span@attention-span": true,
-    "token-optimizer@alexgreensh-token-optimizer": false
+    "token-optimizer@alexgreensh-token-optimizer": false,
+    "tc-edge@zaratan": false,
+    "humanize@zaratan": true,
+    "review-agents@zaratan": true
   },
   "extraKnownMarketplaces": {
     "attention-span": {
@@ -91,6 +94,12 @@
         "repo": "alexgreensh/token-optimizer"
       },
       "autoUpdate": true
+    },
+    "zaratan": {
+      "source": {
+        "source": "github",
+        "repo": "zaratan/atelier"
+      }
     }
   },
   "language": "Français",
