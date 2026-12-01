@@ -44,22 +44,22 @@ focus_pane_right = "prefix+l"
 [[keys.command]]
 key = "alt+left"
 type = "shell"
-command = "~/.config/herdr/herdr-vim-nav left"
+command = "/Users/zaratan/.config/herdr/herdr-vim-nav left"
 
 [[keys.command]]
 key = "alt+down"
 type = "shell"
-command = "~/.config/herdr/herdr-vim-nav down"
+command = "/Users/zaratan/.config/herdr/herdr-vim-nav down"
 
 [[keys.command]]
 key = "alt+up"
 type = "shell"
-command = "~/.config/herdr/herdr-vim-nav up"
+command = "/Users/zaratan/.config/herdr/herdr-vim-nav up"
 
 [[keys.command]]
 key = "alt+right"
 type = "shell"
-command = "~/.config/herdr/herdr-vim-nav right"
+command = "/Users/zaratan/.config/herdr/herdr-vim-nav right"
 
 [ui]
 accent = "#2aa198"  # solarized cyan, softer than base blue
