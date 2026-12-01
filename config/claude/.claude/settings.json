@@ -57,7 +57,7 @@
   },
   "statusLine": {
     "type": "command",
-    "command": "bash ~/.claude/statusline-command.sh"
+    "command": "~/Projects/atelier/statusline/tc-ctx -- bash ~/Projects/atelier/statusline/statusline-command.sh"
   },
   "enabledPlugins": {
     "typescript-lsp@claude-plugins-official": true,

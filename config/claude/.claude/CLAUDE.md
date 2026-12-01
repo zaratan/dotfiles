@@ -8,8 +8,8 @@ workflow ci-dessous s'applique.
 **Session lancée par une tour de contrôle** (une consigne reçue d'une autre session
 Claude, un worktree, une issue) : la consigne prime sur ce fichier. Pas de revue de plan,
 pas d'arrêt par sous-phase. Après implémentation, les revues de la section « Après
-l'implémentation » ci-dessous : `lead-engineer-reviewer` toujours, `ui-ux-designer` dès
-que la tâche touche de l'UI, `tech-architect` quand la consigne le demande. Puis le compte
+l'implémentation » ci-dessous : `review-agents:lead-engineer-reviewer` toujours, `review-agents:ui-ux-designer` dès
+que la tâche touche de l'UI, `review-agents:tech-architect` quand la consigne le demande. Puis le compte
 rendu et l'arrêt. Les questions vont à la tour par `AskUserQuestion`.
 Le reste de ce fichier (git, périmètre, mesure, commentaires, poste) s'applique partout.
 
@@ -30,9 +30,9 @@ Pour toute tâche de développement non-triviale, suivre ce processus :
 
 4. **Mettre à jour la documentation** pertinente (doc de migration, CLAUDE.md projet, etc.)
 5. **Lancer des reviews post-implémentation** — adapter selon la tâche :
-   - **lead-engineer-reviewer** : toujours, sur toute tâche non-triviale
-   - **ui-ux-designer** : si la tâche touche à de l'UI (composants, styles, layout, accessibilité)
-   - **tech-architect** : si la tâche est complexe (changement d'architecture, migration, nouvelle infra)
+   - **review-agents:lead-engineer-reviewer** : toujours, sur toute tâche non-triviale
+   - **review-agents:ui-ux-designer** : si la tâche touche à de l'UI (composants, styles, layout, accessibilité)
+   - **review-agents:tech-architect** : si la tâche est complexe (changement d'architecture, migration, nouvelle infra)
 
 ## Autonomie et écriture
 
