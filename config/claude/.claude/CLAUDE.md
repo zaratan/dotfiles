@@ -32,7 +32,7 @@ Pour toute tâche de développement non-triviale, suivre ce processus :
 5. **Lancer des reviews post-implémentation** — adapter selon la tâche :
    - **review-agents:lead-engineer-reviewer** : toujours, sur toute tâche non-triviale
    - **review-agents:ui-ux-designer** : si la tâche touche à de l'UI (composants, styles, layout, accessibilité)
-   - **review-agents:tech-architect** : si la tâche est complexe (changement d'architecture, migration, nouvelle infra)
+   - **review-agents:tech-architect** : si la tâche est complexe (changement d'architecture, migration, nouvelle infra) ou touche à la sécurité (authentification, droits, jetons, secrets, chiffrement)
 
 ## Autonomie et écriture
 
